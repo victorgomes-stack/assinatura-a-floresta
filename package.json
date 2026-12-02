@@ -1,0 +1,10 @@
+{
+  "name": "assinatura-a-floresta",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Gerador de assinaturas de e-mail animadas do coletivo A Floresta",
+  "engines": { "node": ">=18" },
+  "dependencies": {
+    "@vercel/blob": "^1.0.0"
+  }
+}
